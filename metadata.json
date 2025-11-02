@@ -1,0 +1,5 @@
+{
+  "name": "Milk Procurement Tracker",
+  "description": "An application for farmers to log daily milk quantity, calculate payments based on fat percentage, track credit/advances, and visualize data through a comprehensive dashboard showing top suppliers and weekly trends.",
+  "requestFramePermissions": []
+}
